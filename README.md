@@ -43,5 +43,5 @@ You can put there as many mods as you want not only mine (as long as they are co
 - [Sussythings mod 0.3.zip](Sussythings%20mod%200.3.zip)
 - [Sussythings mod 0.4.zip](Sussythings%20mod%200.4.zip)
 - [Sussythings mod 0.5.zip](Sussythings%20mod%200.5.zip)
-- [Sussythings_ mod Beta_0.6.0.exe](Sussythings_%20mod%20Beta_0.6.0.exe) — earlier Beta 0.6.0 . Pressing INSTALL.bat creates the folders in Minecraft, so there is no need to quit and reload the installation.
+- [Sussythings_ mod Beta_0.6.0.exe](Sussythings_%20mod%20Beta_0.6.0.exe) — earlier Beta 0.6.0. Pressing INSTALL.bat creates the folders in Minecraft, so there is no need to quit and reload the installation.
 - [Sussythings_mod_Beta_0.6.0.exe](Sussythings_mod_Beta_0.6.0.exe) — more recent Beta 0.6.0. Completely overhauled autoinstall method. Download Forge, open this file, click INSTALL(.bat), then create a Minecraft installation that uses the generated "sussythings mod" folder.
