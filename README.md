@@ -20,13 +20,17 @@ Enter the sussythings mod folder and a lot of folders should be generated, one o
 but just put in "mods" the .Jar file i provided to you.
 Once you open again Minecraft you can play my mod, enjoy!
 
-### INSTALL(.bat)
+### INSTALL(.bat) — overhauled autoinstaller
+
+`Sussythings_mod_Beta_0.6.0.exe` is the more recent Beta 0.6.0 file. It is a completely overhauled autoinstall method, described as "much easier to install". It is a different installer from the earlier `Sussythings_ mod Beta_0.6.0.exe`.
 
 Install the mod folder by opening the mod file.
 Then click on INSTALL(.bat) and everything will automatically generate, don't worry.
 
 Create a Minecraft installation, select forge 1.16.5 as version, select as the installation folder the "sussythings mod" folder of the version you want to play (which you can find inside .minecraft\SUS_MODS, full path %AppData%\.minecraft\SUS_MODS\[intendedversion]).
 you can now play my mod, enjoy :D
+
+The earlier file, `Sussythings_ mod Beta_0.6.0.exe` ("NEW INSTALL METHOD"), also installs by pressing INSTALL.bat. That creates the folders in Minecraft and removes the need to quit and reload the installation.
 
 ## Checks and notes
 
@@ -39,7 +43,5 @@ You can put there as many mods as you want not only mine (as long as they are co
 - [Sussythings mod 0.3.zip](Sussythings%20mod%200.3.zip)
 - [Sussythings mod 0.4.zip](Sussythings%20mod%200.4.zip)
 - [Sussythings mod 0.5.zip](Sussythings%20mod%200.5.zip)
-- [Sussythings_ mod Beta_0.6.0.exe](Sussythings_%20mod%20Beta_0.6.0.exe)
-- [Sussythings_mod_Beta_0.6.0.exe](Sussythings_mod_Beta_0.6.0.exe)
-
-The two 0.6.0 .exe files look like duplicates. Both are kept.
+- [Sussythings_ mod Beta_0.6.0.exe](Sussythings_%20mod%20Beta_0.6.0.exe) — earlier Beta 0.6.0, "NEW INSTALL METHOD". Pressing INSTALL.bat creates the folders in Minecraft, so there is no need to quit and reload the installation.
+- [Sussythings_mod_Beta_0.6.0.exe](Sussythings_mod_Beta_0.6.0.exe) — more recent Beta 0.6.0. Completely overhauled autoinstall method, described as "much easier to install". Download Forge, open this file, click INSTALL(.bat), then create a Minecraft installation that uses the generated "sussythings mod" folder.
